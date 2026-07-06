@@ -93,4 +93,14 @@ Se ejecutó una prueba de **Card Sorting Híbrido** con 10 participantes testean
 * **Identidad Visual:** Diseñado con una paleta de colores basada en la gama de **verdes azulados y violetas suaves**, transmitiendo calma, frescura, salud y un enfoque moderno y tecnológico para evitar la fatiga visual.
 
 ---
+
+## 🔗 Enlaces del Proyecto
+
+¡Explorá el proceso de diseño y la interactividad de la aplicación en los siguientes accesos directos!:
+
+* [📂 Reporte Completo de Investigación UX](./DescansApp%20-%20Reporte%20UX%202024%20pdf.pdf)
+* [🎨 Prototipo Interactivo en Alta Fidelidad (Figma)](https://www.figma.com/proto/kxmdkQs5g2yqLFbBWrStoh/Dise%C3%B1o-UI-TT2025?node-id=897-19535&t=ufNMzB9oNz8U6HjP-1)
+* [🎬 Video Promocional / Demo del Flujo](https://youtu.be/kikbc5-vf6g)
+
+---
 *Desarrollado en el marco del programa integrador en Diseño UX/UI - 2024.*
