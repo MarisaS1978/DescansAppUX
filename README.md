@@ -1,106 +1,214 @@
-# 📱 DescansApp — Bienestar Visual y Postural
-
-> **Caso de Estudio UX/UI** — Diseñado para gestionar el bienestar físico y mental de estudiantes y profesionales que afrontan intensas jornadas frente a la pantalla.
-
-DescansApp nace como respuesta a las problemáticas de la era digital y el teletrabajo: el sedentarismo prolongado, la mala postura, la falta de pausas activas y la exposición continua a pantallas que provocan fatiga visual, dolores musculares y estrés.
+ <p align="center">
+  <a href="#español">🇦🇷 Español</a> |
+  <a href="#english">🇬🇧 English</a>
+</p>
 
 ---
+
+<a id="español"></a>
+
+# 📱 DescansApp — Bienestar visual y postural
+
+> **Caso de estudio UX/UI** — Diseño de una aplicación móvil orientada al bienestar físico y mental de estudiantes y profesionales que pasan largas jornadas frente a una pantalla.
+
+DescansApp surge como respuesta a los desafíos de la era digital y el teletrabajo: sedentarismo prolongado, malas posturas, falta de pausas activas y exposición continua a pantallas, factores que pueden provocar fatiga visual, molestias musculares y estrés.
 
 ## 📌 Índice
-1. [Problemática y Oportunidad](#-problemática-y-oportunidad)
-2. [La Solución](#-la-solución)
+
+1. [Problemática y oportunidad](#-problemática-y-oportunidad)
+2. [La solución](#-la-solución)
 3. [User Persona](#-user-persona)
-4. [Proceso de Investigación (UX Research)](#-proceso-de-investigación-ux-research)
-5. [Producto Mínimo Viable (MVP)](#-producto-mínimo-viable-mvp)
-6. [Arquitectura de la Información](#-arquitectura-de-la-información)
-7. [Diseño y Prototipado](#-diseño-y-prototipado)
-8. [Enlaces del Proyecto](#-enlaces-del-proyecto)
+4. [Investigación UX](#-proceso-de-investigación-ux-research)
+5. [Producto mínimo viable](#-producto-mínimo-viable-mvp)
+6. [Arquitectura de la información](#-arquitectura-de-la-información)
+7. [Diseño y prototipado](#-diseño-y-prototipado)
+8. [Enlaces del proyecto](#-enlaces-del-proyecto)
 
 ---
 
-## 🔍 Problemática y Oportunidad
+## 🔍 Problemática y oportunidad
 
-Pasar más de 6-8 horas diarias frente a una computadora produce consecuencias directas en la salud de las personas. El muestreo y el análisis del entorno evidenciaron los siguientes dolores recurrentes:
-* 👁️ **Fatiga visual:** Síntomas constantes de ojos secos, visión borrosa y dolores de cabeza.
-* 🩻 **Molestias posturales:** Dolores agudos en la zona del cuello, hombros y espalda baja.
-* 📉 **Baja productividad:** Pérdida de foco y aumento del cansancio mental debido a la falta de pausas estructuradas.
+Pasar entre 6 y 8 horas diarias frente a una computadora puede tener consecuencias en la salud y el bienestar. La investigación permitió identificar tres problemas recurrentes:
 
-El gran **Insight** descubierto: *Las personas son conscientes de que deben cuidarse, pero la rutina acelerada y la falta de constancia se lo impiden. Necesitan soluciones prácticas integradas en su día a día sin que se sientan como una obligación invasiva.*
+- 👁️ **Fatiga visual:** ojos secos, visión borrosa y dolores de cabeza.
+- 🩻 **Molestias posturales:** dolores en cuello, hombros y espalda baja.
+- 📉 **Disminución de la productividad:** pérdida de concentración y cansancio mental por falta de pausas estructuradas.
 
----
+**Insight principal:** las personas saben que necesitan cuidarse, pero la rutina acelerada y la falta de constancia dificultan incorporar hábitos saludables. Necesitan soluciones prácticas, flexibles y fáciles de integrar en su jornada.
 
-## 💡 La Solución
+## 💡 La solución
 
-**DescansApp** es una aplicación móvil que acompaña al usuario en su jornada combinando productividad con salud. Su propuesta de valor e integraciones clave incluyen:
-* **Recordatorios inteligentes:** Alertas programables y amigables basadas en la rutina y la agenda diaria.
-* **Pausas guiadas de bienestar:** Bloques breves de ejercicios posturales y de relajación visual (técnicas de parpadeo y enfoque).
-* **Educación y tips ergonómicos:** Consejos prácticos sobre la correcta disposición del espacio de trabajo y cuidado de la salud.
-* **Estadísticas de hábitos:** Monitoreo personalizado del progreso para motivar e incentivar la constancia diaria.
+**DescansApp** es una propuesta de aplicación móvil que busca combinar productividad y bienestar mediante herramientas sencillas:
 
----
+- **Recordatorios inteligentes:** alertas programables y adaptables a la rutina diaria.
+- **Pausas guiadas:** ejercicios breves de postura y relajación visual, con técnicas de parpadeo y enfoque.
+- **Educación ergonómica:** consejos para mejorar el espacio de trabajo y promover hábitos saludables.
+- **Estadísticas de hábitos:** seguimiento del progreso para fomentar la constancia.
 
 ## 👤 User Persona
 
-El diseño y flujo se basaron principalmente en el arquetipo de nuestro usuario ideal:
+### Martín Gómez (42 años) — CEO de una startup tecnológica
 
-### **Martín Gómez (42 años) — CEO en Startup Tecnológica (Córdoba, Arg.)**
-* **Contexto:** Sufre jornadas maratónicas frente a su laptop liderando equipos en entornos cambiantes.
-* **Objetivos:** Evitar el cansancio visual y postural sin interrumpir reuniones o momentos críticos del negocio.
-* **Necesidad:** Una herramienta flexible, sutil, intuitiva y sumamente automatizada (que incluya modos rápidos como "No Molestar").
+- **Contexto:** trabaja largas jornadas frente a su computadora y lidera equipos en un entorno dinámico.
+- **Objetivos:** reducir el cansancio visual y las molestias posturales sin interrumpir reuniones ni tareas importantes.
+- **Necesidades:** una herramienta flexible, intuitiva, discreta y automatizada, con opciones rápidas como el modo «No molestar».
+
+## 📊 Proceso de investigación (UX Research)
+
+Se combinaron metodologías cuantitativas y cualitativas para comprender las necesidades de los usuarios y validar la problemática.
+
+- **Benchmarking competitivo:** análisis de herramientas como Pausa en el Trabajo, Routinery y Work & Rest. Se estudiaron sus enfoques de simplicidad, motivación y personalización.
+- **Encuestas cuantitativas:** realizadas a 15 personas. El 100 % de la muestra manifestó experimentar cansancio visual y dolores de espalda.
+- **Entrevistas en profundidad:** entrevistas a 5 usuarios de distintos perfiles profesionales, desde personas dedicadas al Data Entry hasta desarrolladores.
+
+Los resultados ayudaron a definir una experiencia sencilla, flexible y con recordatorios que acompañen al usuario sin resultar invasivos.
+
+## 🛠️ Producto mínimo viable (MVP)
+
+Se priorizaron las funcionalidades esenciales para una primera versión del producto.
+
+### Funcionalidades prioritarias
+
+- [x] Registro e inicio de sesión para guardar configuraciones.
+- [x] Configuración flexible de recordatorios de pausas.
+- [x] Notificaciones en la barra de estado.
+- [x] Guías interactivas con ejercicios visuales y estiramientos básicos.
+
+### Funcionalidades deseables para futuras versiones
+
+- [ ] Integración mediante API con Google Calendar y aplicaciones de fitness.
+- [ ] Gamificación con desafíos semanales y recompensas.
+- [ ] Modo oscuro adaptado a la iluminación del entorno.
+
+## 🗂️ Arquitectura de la información
+
+Se realizó una prueba de **Card Sorting híbrido** con 10 participantes y 20 tarjetas funcionales. A partir del análisis de los resultados, se organizaron los contenidos en cuatro áreas principales:
+
+1. **Inicio / Tablero de control:** acceso al temporizador y al estado diario del bienestar.
+2. **Biblioteca de ejercicios:** actividades de relajación visual, elongación postural y consejos ergonómicos.
+3. **Estadísticas de progreso:** seguimiento de hábitos por día, semana y rachas.
+4. **Configuraciones avanzadas:** personalización de frecuencias, sincronización con agendas y modo reunión.
+
+## 🎨 Diseño y prototipado
+
+El proceso de diseño contempló distintas etapas de exploración y validación:
+
+- **Bocetos iniciales:** exploración de ideas y organización de las primeras pantallas.
+- **Wireframes:** desarrollo de estructuras digitales para definir la navegación y jerarquía de contenidos.
+- **Prototipo de alta fidelidad:** diseño de una experiencia interactiva para representar los principales flujos de la aplicación.
+- **Identidad visual:** selección de una paleta de verdes azulados y violetas suaves para transmitir calma, frescura, bienestar y modernidad.
+
+## 🔗 Enlaces del proyecto
+
+- 📂 [Reporte completo de investigación UX (PDF)](./DescansApp%20-%20Reporte%20UX%202024%20pdf.pdf)
+- 🎨 [Prototipo interactivo de alta fidelidad (Figma)](https://www.figma.com/proto/kxmdkQs5g2yqLFbBWrStoh/Dise%C3%B1o-UI-TT2025?node-id=897-19535&t=ufNMzB9oNz8U6HjP-1)
+- 🎬 [Video promocional / Demo del flujo](https://youtu.be/kikbc5-vf6g)
+
+---
+
+*Proyecto desarrollado en el marco del programa integrador de Diseño UX/UI Talento Tech — 2024.*
 
 ---
 
-## 📊 Proceso de Investigación (UX Research)
+<a id="english"></a>
 
-Para validar la problemática e iterar los flujos principales de la aplicación, implementamos metodologías cuantitativas y cualitativas:
+# 📱 DescansApp — Visual and Postural Well-being
 
-* **Benchmarking Competitivo:** Analizamos herramientas del mercado como *Pausa en el Trabajo*, *Routinery* y *Work & Rest*. Tomamos la simplicidad y el minimalismo funcional de unas, combinados con la motivación y adaptabilidad personalizada para dar forma a DescansApp.
-* **Encuestas Cuantitativas:** Realizadas a una muestra de 15 personas, permitiendo validar que el 100% de la muestra sufre de ojos cansados y dolores de espalda.
-* **Entrevistas en Profundidad:** Entrevistas cualitativas a 5 usuarios clave de diferentes rubros (desde data entry hasta desarrolladores), logrando definir el tono no invasivo de la app.
+> **UX/UI Case Study** — A mobile app concept designed to support the physical and mental well-being of students and professionals who spend long hours in front of screens.
 
----
+DescansApp was created in response to the challenges of the digital era and remote work: prolonged sedentary behavior, poor posture, lack of active breaks, and continuous screen exposure, which can contribute to eye strain, muscle discomfort, and stress.
 
-## 🛠️ Producto Mínimo Viable (MVP)
+## 📌 Table of Contents
 
-Alineado con los objetivos del proyecto, priorizamos las funcionalidades básicas para la primera versión (Happy Path):
-
-### **Imprescindibles (Prioridad Alta)**
-* [x] Registro y Logueo de usuario para salvar configuraciones.
-* [x] Configurador flexible de recordatorios de pausas.
-* [x] Sistema de notificaciones amigables en barra de estado.
-* [x] Guías interactivas con ejercicios visuales y estiramientos base.
-
-### **Deseables (Siguientes Versiones)**
-* [ ] Integración vía API con Google Calendar y apps de Fitness.
-* [ ] Gamificación con retos semanales y recompensas por cumplimiento.
-* [ ] Modo oscuro nativo adaptado a la iluminación del entorno.
+1. [Problem and Opportunity](#-problem-and-opportunity)
+2. [The Solution](#-the-solution)
+3. [User Persona](#-user-persona-1)
+4. [UX Research Process](#-ux-research-process)
+5. [Minimum Viable Product](#-minimum-viable-product-mvp)
+6. [Information Architecture](#-information-architecture)
+7. [Design and Prototyping](#-design-and-prototyping)
+8. [Project Links](#-project-links)
 
 ---
 
-## 🗂️ Arquitectura de la Información
+## 🔍 Problem and Opportunity
 
-Se ejecutó una prueba de **Card Sorting Híbrido** con 10 participantes testeando 20 tarjetas funcionales clave. El análisis estadístico (Dendrograma y Matriz de Similitud) estructuró la app en 4 pilares de navegación nativa:
-1. **Inicio / Tablero de Control:** Acceso directo al temporizador y estado diario del bienestar.
-2. **Biblioteca de Ejercicios:** Categorizada en alivio visual, elongación postural y tips rápidos de ergonomía.
-3. **Estadísticas de Progreso:** Seguimiento analítico por días, semanas y racha de hábitos saludables.
-4. **Configuraciones Avanzadas:** Sincronización con agendas, personalización de frecuencias y activación del Modo Reunión.
+Spending 6 to 8 hours a day in front of a computer can affect people's health and well-being. The research identified three recurring pain points:
+
+- 👁️ **Eye strain:** dry eyes, blurred vision, and headaches.
+- 🩻 **Postural discomfort:** neck, shoulder, and lower back pain.
+- 📉 **Reduced productivity:** loss of focus and mental fatigue due to the lack of structured breaks.
+
+**Key insight:** people know they need to take care of themselves, but busy routines and a lack of consistency make it difficult to develop healthy habits. They need practical, flexible solutions that fit naturally into their workday.
+
+## 💡 The Solution
+
+**DescansApp** is a mobile app concept that aims to combine productivity and well-being through simple tools:
+
+- **Smart reminders:** scheduled alerts that adapt to users' daily routines.
+- **Guided breaks:** short posture exercises and visual relaxation techniques, including blinking and focusing exercises.
+- **Ergonomic education:** practical tips to improve workspaces and encourage healthy habits.
+- **Habit statistics:** progress tracking to help users build consistency.
+
+## 👤 User Persona
+
+### Martín Gómez (42) — CEO at a technology startup
+
+- **Context:** works long hours at his computer and leads teams in a fast-paced environment.
+- **Goals:** reduce eye strain and postural discomfort without interrupting meetings or important tasks.
+- **Needs:** a flexible, intuitive, unobtrusive, and automated tool, including quick options such as a "Do Not Disturb" mode.
+
+## 📊 UX Research Process
+
+Quantitative and qualitative research methods were combined to understand users' needs and validate the problem.
+
+- **Competitive benchmarking:** analysis of tools such as Pausa en el Trabajo, Routinery, and Work & Rest, exploring their approaches to simplicity, motivation, and personalization.
+- **Quantitative surveys:** conducted with 15 participants. 100% of the sample reported experiencing eye strain and back pain.
+- **In-depth interviews:** interviews with 5 users from different professional backgrounds, ranging from data entry specialists to software developers.
+
+The findings helped define a simple, flexible experience with reminders that support users without becoming intrusive.
+
+## 🛠️ Minimum Viable Product (MVP)
+
+The essential features for the first version of the product were prioritized.
+
+### High-priority features
+
+- [x] User registration and login to save preferences.
+- [x] Flexible break reminder settings.
+- [x] Status bar notifications.
+- [x] Interactive guides with visual exercises and basic stretches.
+
+### Future enhancements
+
+- [ ] API integration with Google Calendar and fitness apps.
+- [ ] Gamification with weekly challenges and rewards.
+- [ ] Dark mode adapted to ambient lighting.
+
+## 🗂️ Information Architecture
+
+A **hybrid Card Sorting** exercise was conducted with 10 participants and 20 functional cards. Based on the results, the content was organized into four main navigation areas:
+
+1. **Home / Dashboard:** quick access to the timer and daily well-being status.
+2. **Exercise Library:** visual relaxation activities, postural stretches, and ergonomic tips.
+3. **Progress Statistics:** daily and weekly habit tracking and streaks.
+4. **Advanced Settings:** frequency customization, calendar synchronization, and meeting mode.
+
+## 🎨 Design and Prototyping
+
+The design process included several stages of exploration and validation:
+
+- **Initial sketches:** exploring ideas and organizing the first screens.
+- **Wireframes:** creating digital layouts to define navigation and content hierarchy.
+- **High-fidelity prototype:** designing an interactive experience to represent the app's main user flows.
+- **Visual identity:** selecting a palette of blue-green tones and soft purples to communicate calmness, freshness, well-being, and a modern feel.
+
+## 🔗 Project Links
+
+- 📂 [Complete UX Research Report (PDF)](./DescansApp%20-%20Reporte%20UX%202024%20pdf.pdf)
+- 🎨 [High-Fidelity Interactive Prototype (Figma)](https://www.figma.com/proto/kxmdkQs5g2yqLFbBWrStoh/Dise%C3%B1o-UI-TT2025?node-id=897-19535&t=ufNMzB9oNz8U6HjP-1)
+- 🎬 [Promotional Video / Flow Demo](https://youtu.be/kikbc5-vf6g)
 
 ---
 
-## 🎨 Diseño y Prototipado
-
-* **Fidelidad:** El proyecto evolucionó desde bocetos en baja fidelidad hechos a mano, wireframes digitales, hasta un prototipo interactivo en alta fidelidad funcional.
-* **Identidad Visual:** Diseñado con una paleta de colores basada en la gama de **verdes azulados y violetas suaves**, transmitiendo calma, frescura, salud y un enfoque moderno y tecnológico para evitar la fatiga visual.
-
----
-
-## 🔗 Enlaces del Proyecto
-
-¡Explorá el proceso de diseño y la interactividad de la aplicación en los siguientes accesos directos!:
-
-* [📂 Reporte Completo de Investigación UX](./DescansApp%20-%20Reporte%20UX%202024%20pdf.pdf)
-* [🎨 Prototipo Interactivo en Alta Fidelidad (Figma)](https://www.figma.com/proto/kxmdkQs5g2yqLFbBWrStoh/Dise%C3%B1o-UI-TT2025?node-id=897-19535&t=ufNMzB9oNz8U6HjP-1)
-* [🎬 Video Promocional / Demo del Flujo](https://youtu.be/kikbc5-vf6g)
-
----
-*Desarrollado en el marco del programa integrador en Diseño UX/UI - 2024.*
+*Project developed as part of the UX/UI Design integrative program Talento Tech— 2024.*
